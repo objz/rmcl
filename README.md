@@ -2,6 +2,8 @@
 
 # rmcl
 
+> **Development notice:** This project is not abandoned. I am taking a short break and expect to resume active development within a month at the latest. In the meantime, I will continue to review and merge pull requests and other contributions.
+
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
